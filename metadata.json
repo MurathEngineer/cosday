@@ -1,0 +1,6 @@
+{
+  "name": "cosday",
+  "description": "Doğum tarih ve saatini 13.8 milyar yıllık Kozmik Yıl takvimine dönüştüren, o anın evren raporunu ve kartpostalını sunan kişisel hediye kutusu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
